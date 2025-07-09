@@ -1,0 +1,97 @@
+# Translation of Plugins - Import Export Suite for CSV and XML Datafeed - Stable (latest release) in French (France)
+# This file is distributed under the same license as the Plugins - Import Export Suite for CSV and XML Datafeed - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-01-30 18:36:39+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: fr\n"
+"Project-Id-Version: Plugins - Import Export Suite for CSV and XML Datafeed - Stable (latest release)\n"
+
+#: recommended-addons.php:95
+msgid "Install & Activate All"
+msgstr "Tout installer et activer"
+
+#: wp-ultimate-csv-importer.php:235
+msgid "Manage Addons"
+msgstr "Gérer les modules"
+
+#: SmackcliHandler.php:148
+msgid "Import completed. [ time: %s ]"
+msgstr "Importation terminée. [ durée : %s ]"
+
+#: recommended-addons.php:82
+msgid "Export your Posts, Pages, Custom Posts, Users, Comments, and WooCommerce Products data as CSV files from the WordPress."
+msgstr "Exportez les données de vos articles, pages, publications personnalisées, comptes, commentaires et produits WooCommerce sous forme de fichiers CSV depuis WordPress."
+
+#: recommended-addons.php:64
+msgid "Import your WooCommerce Products records with attributes, categories, tags, and images available in the CSV/XML file."
+msgstr "Importez vos enregistrements de produits WooCommerce avec les attributs, catégories, étiquettes et images disponibles dans le fichier CSV/XML."
+
+#: recommended-addons.php:47
+msgid "Import your user records available in the CSV/XML file with custom fields, Woocommerce Shipping and Billing details."
+msgstr "Importez vos enregistrements de compte disponibles dans le fichier CSV/XML avec les champs personnalisés, les détails d’expédition et de facturation WooCommerce."
+
+#: wp-ultimate-csv-importer.php:133
+msgid "Import Posts, Custom Posts, Pages, Media, SEO and more from your CSV data with ease."
+msgstr "Importez facilement des articles, des publications personnalisées, des pages, des données SEO, etc. à partir de vos données CSV."
+
+#: wp-ultimate-csv-importer.php:133
+msgid "CSV Importer"
+msgstr "Outil d’importation CSV"
+
+#. Author URI of the plugin
+#: wp-ultimate-csv-importer.php
+msgid "https://www.smackcoders.com/wordpress.html"
+msgstr "https://www.smackcoders.com/wordpress.html"
+
+#: MediaHandling.php:1231
+msgid "The file %1$s can not be deleted by the web server, most likely because the permissions on the file are wrong."
+msgstr "Le fichier %1$s ne peut pas être supprimé par le serveur web, très probablement parce que les droits sur le fichier sont erronés."
+
+#: wp-ultimate-csv-importer.php:504
+msgid "Maintenance Mode"
+msgstr "Mode maintenance"
+
+#: SmackCSVImporterInstall.php:217
+msgid "for 10x faster import performance with easy user interface."
+msgstr "pour des performances d’importation 10x plus rapides avec une interface utilisateur facile."
+
+#: SmackCSVImporterInstall.php:217
+msgid "Download and replace the latest version of"
+msgstr "Télécharger et remplacer la dernière version de"
+
+#: SmackCSVImporterInstall.php:217
+msgid "Upgrade Notice:"
+msgstr "Avis de mise à niveau :"
+
+#. Author of the plugin
+#: wp-ultimate-csv-importer.php
+msgid "Smackcoders"
+msgstr "Smackcoders"
+
+#. Description of the plugin
+#: wp-ultimate-csv-importer.php
+msgid "Seamlessly create posts, custom posts, pages, media, SEO and more from your CSV data with ease."
+msgstr "Créez en toute transparence des articles, publications personnalisées, pages, médias, du SEO et plus encore à partir de vos données CSV en toute simplicité."
+
+#: SmackCSVImporterInstall.php:73
+msgid "Ultimate CSV Importer PRO data update complete. Thank you for updating to the latest version!"
+msgstr "Mise à jour des données Ultimate CSV importer PRO terminée. Merci d’avoir mis à jour à la dernière version !"
+
+#. Plugin URI of the plugin
+#: wp-ultimate-csv-importer.php
+msgid "https://www.smackcoders.com/wp-ultimate-csv-importer-pro.html"
+msgstr "https://www.smackcoders.com/wp-ultimate-csv-importer-pro.html"
+
+#. Plugin Name of the plugin
+#: wp-ultimate-csv-importer.php
+msgid "WP Ultimate CSV Importer"
+msgstr "WP Ultimate CSV Importer"
+
+#: importExtensions/ElementorImport.php:100
+msgid "View &#8220;%s&#8221;"
+msgstr "Voir &#8220;%s&#8221;"
